@@ -1,0 +1,29 @@
+﻿{
+  "name": "GoatReview",
+  "sectionTitle": "🤹 Multi-Creator Channels, Creator Name Unkown",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET, Akka.NET, Architecture",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://goatreview.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://goatreview.com/rss/"
+    }
+  ]
+}

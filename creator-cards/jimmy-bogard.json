@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jimmy Bogard",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "AutoMapper, .NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/jimmybogard/",
+    "twitter": "https://twitter.com/jbogard",
+    "github": "https://github.com/jbogard",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://jimmybogard.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://jimmybogard.com/rss/"
+    }
+  ]
+}

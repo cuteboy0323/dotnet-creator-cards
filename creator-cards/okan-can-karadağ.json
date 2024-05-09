@@ -1,0 +1,33 @@
+﻿{
+  "name": "Okan Can Karadağ",
+  "sectionTitle": null,
+  "countryCode": "tr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/okancankaradag/",
+    "twitter": "",
+    "github": "https://github.com/okankrdg",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://okankaradag.com/en/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://okankaradag.com/en/feed"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://okankaradag.com/en/comments/feed"
+    }
+  ]
+}

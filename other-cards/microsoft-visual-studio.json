@@ -1,0 +1,45 @@
+﻿{
+  "name": "Microsoft Visual Studio",
+  "sectionTitle": "👔 Official MSFT / .NET Foundation Content Resources / Xamarin",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET, Visual Studio",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/visualstudio",
+    "linkedin": "",
+    "twitter": "https://twitter.com/VisualStudio",
+    "github": "https://github.com/microsoft/vscode",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://devblogs.microsoft.com/visualstudio/"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/c/visualstudio"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://twitter.com/VisualStudio"
+    },
+    {
+      "name": "Homepage",
+      "url": "https://visualstudio.microsoft.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChqrDOwARrxdJF-ykAptc7w"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://devblogs.microsoft.com/visualstudio/feed/"
+    }
+  ]
+}

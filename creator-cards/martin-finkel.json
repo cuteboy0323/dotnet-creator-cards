@@ -1,0 +1,37 @@
+﻿{
+  "name": "Martin Finkel",
+  "sectionTitle": null,
+  "countryCode": "fr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "NET, Architecture",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/martin-finkel-a9368571/",
+    "twitter": "https://twitter.com/martz2804",
+    "github": "https://github.com/mfkl",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://mfkl.github.io"
+    },
+    {
+      "name": "Bio.Link",
+      "url": "https://bio.link/mfkl"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://mfkl.github.io/feed.xml"
+    },
+    {
+      "type": "AHrefFeedType",
+      "url": "https://mfkl.github.io/feed.xml"
+    }
+  ]
+}

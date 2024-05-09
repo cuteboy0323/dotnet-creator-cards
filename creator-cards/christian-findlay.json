@@ -1,0 +1,24 @@
+﻿{
+  "name": "Christian Findlay",
+  "sectionTitle": null,
+  "countryCode": "au",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/cfdevelop",
+    "github": "https://github.com/MelbourneDeveloper",
+    "mastodon": "https://fosstodon.org/@cfdevelop",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://christianfindlay.com"
+    }
+  ],
+  "feeds": []
+}

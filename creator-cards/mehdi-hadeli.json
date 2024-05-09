@@ -1,0 +1,29 @@
+﻿{
+  "name": "Mehdi Hadeli",
+  "sectionTitle": null,
+  "countryCode": "ir",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Software Engineer | Microservices and Open Source Enthusiast 💙",
+  "tags": "Architecture, .NET, ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/mehdihadeli/",
+    "twitter": "https://twitter.com/mehdi_hadeli",
+    "github": "https://github.com/mehdihadeli",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://mehdihadeli.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "BlogRssTag",
+      "url": "https://mehdihadeli.com/rss.xml"
+    }
+  ]
+}

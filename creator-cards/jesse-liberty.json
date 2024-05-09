@@ -1,0 +1,41 @@
+﻿{
+  "name": "Jesse Liberty",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, .NET MAUI, git",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "https://github.com/jesseliberty",
+    "mastodon": "https://hachyderm.io/@jesseliberty",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://jesseliberty.com/"
+    },
+    {
+      "name": "Blog RSS",
+      "url": "http://feeds.feedburner.com/JesseLiberty"
+    },
+    {
+      "name": "Podcast",
+      "url": "https://jesseliberty.com/podcast"
+    },
+    {
+      "name": "Other",
+      "url": "https://jesseliberty.com/find-me"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "BlogRssTag",
+      "url": "http://feeds.feedburner.com/JesseLiberty"
+    }
+  ]
+}

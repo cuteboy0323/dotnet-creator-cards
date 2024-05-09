@@ -1,0 +1,29 @@
+﻿{
+  "name": "Fons Sonnemans",
+  "sectionTitle": null,
+  "countryCode": "nl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "C#, .NET, ASP.NET, WinUI",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/fonssonnemans",
+    "github": "https://github.com/sonnemaf",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://reflectionit.nl/blog"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.reflectionit.nl/blog/rss"
+    }
+  ]
+}

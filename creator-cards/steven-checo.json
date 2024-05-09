@@ -1,0 +1,29 @@
+﻿{
+  "name": "Steven Checo",
+  "sectionTitle": null,
+  "countryCode": "do",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET MAUI",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://checox.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://checox.com/feed/"
+    }
+  ]
+}

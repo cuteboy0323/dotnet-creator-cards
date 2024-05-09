@@ -1,0 +1,29 @@
+﻿{
+  "name": "Julian Ewers-Peters",
+  "sectionTitle": null,
+  "countryCode": "de",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Freelance Mobile App Developer and Blogger working with C#, Xamarin.Forms and .NET MAUI",
+  "tags": ".NET, C#, MVVM, .NET MAUI, Xamarin.Forms",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://linkedin.com/in/jewerspeters",
+    "twitter": "",
+    "github": "https://github.com/ewerspej",
+    "mastodon": "https://hachyderm.io/@ewerspej",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://ewerspej.hashnode.dev"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "AHrefFeedType",
+      "url": "https://ewerspej.hashnode.dev/rss.xml"
+    }
+  ]
+}

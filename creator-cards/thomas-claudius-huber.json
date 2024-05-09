@@ -1,0 +1,24 @@
+﻿{
+  "name": "Thomas Claudius Huber",
+  "sectionTitle": null,
+  "countryCode": "de",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Blazor, WinUI 3",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/thomasclaudiush",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Pluralsight",
+      "url": "https://app.pluralsight.com/profile/author/thomas-huber"
+    }
+  ],
+  "feeds": []
+}

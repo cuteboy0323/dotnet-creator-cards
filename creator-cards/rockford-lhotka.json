@@ -1,0 +1,29 @@
+﻿{
+  "name": "Rockford Lhotka",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://www.twitter.com/rockylhotka",
+    "github": "https://github.com/rockfordlhotka",
+    "mastodon": "https://fosstodon.org/@rockylhotka",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.lhotka.net"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "http://feeds.feedburner.com/RockyLhotka"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿{
+  "name": "Simon Wåhlin",
+  "sectionTitle": null,
+  "countryCode": "se",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "PowerShell, Azure",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/SimonAutomates",
+    "linkedin": "",
+    "twitter": "https://twitter.com/SimonWahlin",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.simonw.se/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnOGqjenFXQV53QfEWMJyzA"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://blog.simonw.se/index.xml"
+    }
+  ]
+}

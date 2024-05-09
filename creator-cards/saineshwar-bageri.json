@@ -1,0 +1,33 @@
+﻿{
+  "name": "Saineshwar Bageri",
+  "sectionTitle": null,
+  "countryCode": "in",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/saihacksoft",
+    "github": "https://github.com/saineshwar",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://tutexchange.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://tutexchange.com/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://tutexchange.com/comments/feed/"
+    }
+  ]
+}

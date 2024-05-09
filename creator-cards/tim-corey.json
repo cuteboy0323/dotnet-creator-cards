@@ -1,0 +1,33 @@
+﻿{
+  "name": "Tim Corey",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, ASP.NET Core",
+  "socials": {
+    "youtube": "https://youtube.com/user/IAmTimCorey",
+    "linkedin": "",
+    "twitter": "https://twitter.com/IAmTimCorey",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://iamtimcorey.com/p/podcast"
+    },
+    {
+      "name": "Blog",
+      "url": "https://blog.iamtimcorey.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-ptWR16ITQyYOglXyQmpzw"
+    }
+  ]
+}

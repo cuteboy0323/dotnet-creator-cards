@@ -1,0 +1,33 @@
+﻿{
+  "name": "Marco Siccardi",
+  "sectionTitle": null,
+  "countryCode": "ch",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Xamarin",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/msicc/",
+    "twitter": "",
+    "github": "https://github.com/MSicc",
+    "mastodon": "https://mastodon.social/@msicc",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://msicc.net/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://msicc.net/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://msicc.net/comments/feed/"
+    }
+  ]
+}

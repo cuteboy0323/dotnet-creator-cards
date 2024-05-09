@@ -1,0 +1,33 @@
+﻿{
+  "name": "Max Hamulyák",
+  "sectionTitle": null,
+  "countryCode": "nl",
+  "slogan": "Building a solid solution is more important than the technology used",
+  "type": "CREATOR",
+  "bio": "Hi, my name is Max; I started blogging to share ideas and solutions to problems I encountered",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/maxhamulyak/",
+    "twitter": "https://twitter.com/kaylumah",
+    "github": "https://github.com/kaylumah",
+    "mastodon": "https://fosstodon.org/@kaylumah@mastodon.nl",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://kaylumah.nl/blog"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://kaylumah.nl/feed.xml"
+    },
+    {
+      "type": "AHrefFeedType",
+      "url": "https://kaylumah.nl/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+﻿{
+  "name": "Andrea Angella",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/AndreaAngella",
+    "linkedin": "https://www.linkedin.com/in/andreaangella/",
+    "twitter": "https://twitter.com/angella_andrea",
+    "github": "https://github.com/angellaa",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.productivecsharp.com/blog/"
+    },
+    {
+      "name": "Site",
+      "url": "https://www.productivecsharp.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.productivecsharp.com/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.productivecsharp.com/comments/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXflBJMuMQ7INty0hZCAvLg"
+    }
+  ]
+}

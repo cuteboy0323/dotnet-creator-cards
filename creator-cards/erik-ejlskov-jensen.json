@@ -1,0 +1,33 @@
+﻿{
+  "name": "Erik Ejlskov Jensen",
+  "sectionTitle": null,
+  "countryCode": "dk",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "EF Core, ADO.NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/erikej",
+    "github": "https://github.com/ErikEJ",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://erikej.github.io/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://erikej.github.io/feed.xml"
+    },
+    {
+      "type": "AHrefFeedType",
+      "url": "https://erikej.github.io/feed.xml"
+    }
+  ]
+}

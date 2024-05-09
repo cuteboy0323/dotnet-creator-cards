@@ -1,0 +1,33 @@
+﻿{
+  "name": "Andrew Lock",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/andrewdlock/",
+    "twitter": "https://twitter.com/andrewlocknet",
+    "github": "https://github.com/andrewlock",
+    "mastodon": "https://hachyderm.io/@andrewlock",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://andrewlock.net/"
+    },
+    {
+      "name": "Book",
+      "url": "https://manning.com/books/asp-dot-net-core-in-action-3e"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "dotnet",
+      "url": "https://andrewlock.net/rss.xml"
+    }
+  ]
+}

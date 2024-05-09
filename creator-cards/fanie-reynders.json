@@ -1,0 +1,37 @@
+﻿{
+  "name": "Fanie Reynders",
+  "sectionTitle": null,
+  "countryCode": "nl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Azure",
+  "socials": {
+    "youtube": "https://youtube.com/faniereynders",
+    "linkedin": "",
+    "twitter": "https://twitter.com/FanieReynders",
+    "github": "https://github.com/faniereynders",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Twitch",
+      "url": "https://twitch.tv/faniereynders"
+    },
+    {
+      "name": "Blog",
+      "url": "https://reynders.co/blog/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiRJnaI0xIJj695qVyu9xoA"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://reynders.co/blog/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿{
+  "name": "Jimmy Engström",
+  "sectionTitle": null,
+  "countryCode": "se",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Blazor, Podcast",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/EngstromJimmy",
+    "github": "https://github.com/EngstromJimmy",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://www.codingafterwork.com/"
+    },
+    {
+      "name": "Blog",
+      "url": "https://engstromjimmy.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://engstromjimmy.com/feed/rss/"
+    }
+  ]
+}

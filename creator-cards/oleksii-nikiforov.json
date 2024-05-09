@@ -1,0 +1,33 @@
+﻿{
+  "name": "Oleksii Nikiforov",
+  "sectionTitle": null,
+  "countryCode": "ua",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, ASP.NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/nikiforov-oleksii/",
+    "twitter": "https://twitter.com/nikiforovall",
+    "github": "https://github.com/nikiforovAll",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://nikiforovall.github.io"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://nikiforovall.github.io/feed.xml"
+    },
+    {
+      "type": "AHrefFeedType",
+      "url": "https://nikiforovall.github.io/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿{
+  "name": "Daniel Cazzulino",
+  "sectionTitle": null,
+  "countryCode": "ar",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/danielcazzulino/",
+    "twitter": "https://twitter.com/kzu",
+    "github": "https://github.com/kzu",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.cazzulino.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.cazzulino.com/feed.xml"
+    }
+  ]
+}

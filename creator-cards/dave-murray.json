@@ -1,0 +1,29 @@
+﻿{
+  "name": "Dave Murray",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Xamarin",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/dave-murray-glasgow/",
+    "twitter": "",
+    "github": "https://github.com/irongut",
+    "mastodon": "https://mastodon.scot/@irongut",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.taranissoftware.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "AHrefFeedType",
+      "url": "https://blog.taranissoftware.com/rss.xml"
+    }
+  ]
+}

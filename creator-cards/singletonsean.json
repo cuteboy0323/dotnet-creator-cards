@@ -1,0 +1,29 @@
+﻿{
+  "name": "SingletonSean",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "WPF, .NET, C#",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/SingletonSean",
+    "linkedin": "",
+    "twitter": "",
+    "github": "https://github.com/sdodson99",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://seandodson.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7X9mQ_XtTYWzr9Tf_NYcIg"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿{
+  "name": "Milan Jovanović",
+  "sectionTitle": null,
+  "countryCode": "rs",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Architecture",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/MilanJovanovicTech",
+    "linkedin": "https://www.linkedin.com/in/milan-jovanovic",
+    "twitter": "https://twitter.com/mjovanovictech",
+    "github": "https://github.com/m-jovanovic",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.milanjovanovic.tech/blog"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.milanjovanovic.tech/rss/feed.xml"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCC_dVe-RI-vgCZfls06mDZQ"
+    }
+  ]
+}

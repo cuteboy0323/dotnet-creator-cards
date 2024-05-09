@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jhonatan Oliveira",
+  "sectionTitle": null,
+  "countryCode": "ca",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, ASP.NET Core, .NET MAUI",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/jhonatanfernando/",
+    "twitter": "https://twitter.com/jhonatanfoliv",
+    "github": "https://github.com/jhonatanfernando",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.jhonatanoliveira.dev/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "AHrefFeedType",
+      "url": "https://blog.jhonatanoliveira.dev/rss.xml"
+    }
+  ]
+}

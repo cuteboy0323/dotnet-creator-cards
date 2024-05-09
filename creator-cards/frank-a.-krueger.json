@@ -1,0 +1,33 @@
+﻿{
+  "name": "Frank A. Krueger",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET MAUI, .NET, Podcast",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/praeclarum",
+    "github": "https://github.com/praeclarum",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast (Merge Conflict)",
+      "url": "https://www.mergeconflict.fm/"
+    },
+    {
+      "name": "Blog",
+      "url": "https://praeclarum.org/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://praeclarum.org/rss"
+    }
+  ]
+}

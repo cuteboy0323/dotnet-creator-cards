@@ -1,0 +1,37 @@
+﻿{
+  "name": "Oskar Dudycz",
+  "sectionTitle": null,
+  "countryCode": "pl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Event-Driven Architecture",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/oskardudycz/",
+    "twitter": "https://twitter.com/oskar_at_net",
+    "github": "https://github.com/oskardudycz",
+    "mastodon": "https://hachyderm.io/@oskardudycz",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://event-driven.io/en/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://event-driven.io/rss.xml"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://event-driven.io/newsletter-pl-rss.xml"
+    },
+    {
+      "type": "AHrefFeedType",
+      "url": "https://event-driven.io/rss.xml"
+    }
+  ]
+}

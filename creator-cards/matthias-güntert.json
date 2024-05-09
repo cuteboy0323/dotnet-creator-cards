@@ -1,0 +1,29 @@
+﻿{
+  "name": "Matthias Güntert",
+  "sectionTitle": null,
+  "countryCode": "ch",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Azure, ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/matthiasguentert/",
+    "twitter": "",
+    "github": "https://github.com/matthiasguentert/",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.azureblue.io/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.azureblue.io/rss/"
+    }
+  ]
+}

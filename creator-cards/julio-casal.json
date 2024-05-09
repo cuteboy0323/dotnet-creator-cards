@@ -1,0 +1,33 @@
+{
+  "name": "Julio Casal",
+  "type": "CREATOR",
+  "tags": "C#, .NET, Azure, DevOps, Microservices",
+  "github": "https://github.com/julioct",
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://juliocasal.com/blog"
+    },        
+    {
+      "name": "Youtube",
+      "url": "https://www.youtube.com/@juliocasal"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "dotnet",
+      "url": "https://juliocasal.com/feed.xml"
+    },        
+    {
+      "type": "dotnet",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCw8aBxRvQ2ksWNFuO5eHdmA"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Building Microservices With .NET",
+      "description": "Unlock The New Way To Build Cloud Ready .NET Systems At Scale",
+      "url": "https://dotnetmicroservices.com"
+    }
+  ]
+}

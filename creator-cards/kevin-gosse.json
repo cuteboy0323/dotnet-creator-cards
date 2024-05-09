@@ -1,0 +1,29 @@
+﻿{
+  "name": "Kevin Gosse",
+  "sectionTitle": null,
+  "countryCode": "fr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/KooKiz",
+    "github": "https://github.com/kevingosse",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://minidump.net/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://medium.com/feed/@kevingosse"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+﻿{
+  "name": "Spyros Katsios",
+  "sectionTitle": null,
+  "countryCode": "gr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "https://www.youtube.com/@spyroskatsios",
+    "linkedin": "https://www.linkedin.com/in/spyros-katsios",
+    "twitter": "https://twitter.com/spyroskatsios",
+    "github": "https://github.com/spyroskatsios",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC91SUd8lnuu9scTjs6cBx4Q"
+    }
+  ]
+}

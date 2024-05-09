@@ -1,0 +1,29 @@
+﻿{
+  "name": "Peter Foot",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": ".NET Mobile and Bluetooth developer | Microsoft MVP since 2003",
+  "tags": ".NET, C#, Mobile, Bluetooth",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://linkedin.com/in/pfoot",
+    "twitter": "https://twitter.com/peterfoot",
+    "github": "https://github.com/peterfoot",
+    "mastodon": "https://mastodon.online/@peterfoot",
+    "sessionize": "https://sessionize.com/peterfoot"
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://inthehand.com/blog"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://inthehand.com/feed/"
+    }
+  ]
+}

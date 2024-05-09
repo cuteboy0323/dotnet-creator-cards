@@ -1,0 +1,29 @@
+﻿{
+  "name": "tutorials.EU",
+  "sectionTitle": "🤹 Multi-Creator Channels, Creator Name Unkown",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/tutorialsEU",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Courses",
+      "url": "https://tutorials.eu/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGjv_3tbzJ8yKuvacoqmO-Q"
+    }
+  ]
+}

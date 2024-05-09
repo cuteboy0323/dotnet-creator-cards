@@ -1,0 +1,27 @@
+{
+  "name": "Owain Williams",
+  "type": "CREATOR",
+  "tags": ".NET, C#, ASP.NET",
+  "github": "https://github.com/OwainWilliams",
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.owain.codes/"
+    }
+  ],
+  "feeds": [{
+    "type": "dotnet",
+    "url": "https://owain.codes/rss?category=dotnet"
+  },
+  {
+    "type": "personal",
+    "url": "https://owain.codes/rss?category=thoughts"
+  }],
+  "projects": [
+    {
+      "name": "H5YR",
+      "description": "High Five, You Rock - A celebration of awesomeness in open source communities",
+      "url": "https://github.com/H5YR/High5YouRock"
+    }
+  ]
+}

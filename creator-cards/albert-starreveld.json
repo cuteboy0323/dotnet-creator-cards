@@ -1,0 +1,29 @@
+﻿{
+  "name": "Albert Starreveld",
+  "sectionTitle": null,
+  "countryCode": "nl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Azure, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/albert-starreveld/",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://medium.com/@abstarreveld"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://medium.com/feed/@abstarreveld"
+    }
+  ]
+}

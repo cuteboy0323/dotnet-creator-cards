@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jeremy Sinclair",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/jeremy-sinclair-39b6256/",
+    "twitter": "https://twitter.com/sinclairinat0r",
+    "github": "https://github.com/snickler",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://sinclairinat0r.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://sinclairinat0r.com/rss"
+    }
+  ]
+}

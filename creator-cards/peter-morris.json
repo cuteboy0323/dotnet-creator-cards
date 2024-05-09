@@ -1,0 +1,24 @@
+﻿{
+  "name": "Peter Morris",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Blazor",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/MrPeterLMorris",
+    "github": "https://github.com/mrpmorris/",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Site",
+      "url": "https://blazor-university.com"
+    }
+  ],
+  "feeds": []
+}

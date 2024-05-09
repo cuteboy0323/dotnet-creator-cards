@@ -1,0 +1,29 @@
+﻿{
+  "name": "Omid Ahmadpour",
+  "sectionTitle": null,
+  "countryCode": "ir",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Microservices, .NET, C#, Clean Architecture, Clean Code, Azure",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/omid-ahmadpour/",
+    "twitter": "",
+    "github": "https://github.com/omid-ahmadpour",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://medium.com/@omid-ahmadpour"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://medium.com/feed/@omid-ahmadpour"
+    }
+  ]
+}

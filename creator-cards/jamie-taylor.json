@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jamie Taylor",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Podcast, .NET",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/JamieTaylorDotNetCore/videos",
+    "linkedin": "",
+    "twitter": "https://twitter.com/dotnetcoreshow/",
+    "github": "https://github.com/GaProgMan",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://dotnetcore.show"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTDz8IxVCKPmhLemR9eOLPQ"
+    }
+  ]
+}

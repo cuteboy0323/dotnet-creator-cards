@@ -1,0 +1,29 @@
+﻿{
+  "name": "Saar Shen",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "https://youtube.com/c/CodewithSaar",
+    "linkedin": "",
+    "twitter": "https://twitter.com/CodeWithSaar",
+    "github": "https://github.com/xiaomi7732",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Site",
+      "url": "https://www.codewithsaar.net/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFVGdkhRh174GKg9gVEhY6A"
+    }
+  ]
+}

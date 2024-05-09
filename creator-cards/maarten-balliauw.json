@@ -1,0 +1,33 @@
+﻿{
+  "name": "Maarten Balliauw",
+  "sectionTitle": null,
+  "countryCode": "be",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/maartenballiauw/",
+    "twitter": "https://twitter.com/maartenballiauw",
+    "github": "https://github.com/maartenba",
+    "mastodon": "https://mastodon.online/@maartenballiauw",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.maartenballiauw.be/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://blog.maartenballiauw.be/feed.xml"
+    },
+    {
+      "type": "AHrefFeedType",
+      "url": "https://blog.maartenballiauw.be/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿{
+  "name": "Lee Richardson",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, .NET MAUI",
+  "socials": {
+    "youtube": "https://www.youtube.com/@LeeRichardson200/",
+    "linkedin": "https://www.linkedin.com/in/leerichardson/",
+    "twitter": "https://twitter.com/lprichar",
+    "github": "https://github.com/lprichar",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "http://www.leerichardson.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "http://www.leerichardson.com/feeds/posts/default"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8W6--RkixZ6qcsyPGQTUFA"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jonathan Dick",
+  "sectionTitle": null,
+  "countryCode": "ca",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Microsoft, .NET MAUI, Xamarin, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/redth",
+    "github": "https://github.com/redth",
+    "mastodon": "https://mas.to/@redth",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://redth.codes/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "AHrefFeedType",
+      "url": "https://redth.codes/rss.xml"
+    }
+  ]
+}

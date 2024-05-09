@@ -1,0 +1,29 @@
+﻿{
+  "name": "Laurent Egbakou",
+  "sectionTitle": null,
+  "countryCode": "fr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Azure",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/lioncoding",
+    "github": "https://github.com/egbakou",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://lioncoding.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://lioncoding.com/rss.xml"
+    }
+  ]
+}

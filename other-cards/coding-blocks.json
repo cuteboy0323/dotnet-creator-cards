@@ -1,0 +1,24 @@
+﻿{
+  "name": "Coding Blocks",
+  "sectionTitle": "🤹 Multi-Creator Channels, Creator Name Unkown",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET Podcast",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://www.codingblocks.net/"
+    }
+  ],
+  "feeds": []
+}

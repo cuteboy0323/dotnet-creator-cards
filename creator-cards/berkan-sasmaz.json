@@ -1,0 +1,29 @@
+﻿{
+  "name": "Berkan Sasmaz",
+  "sectionTitle": null,
+  "countryCode": "tr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "ABP Framework, .NET, Architecture",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/berkansasmaz/",
+    "twitter": "https://twitter.com/berkansasmazz",
+    "github": "https://github.com/berkansasmaz",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://berkansasmaz.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "dotnet",
+      "url": "https://www.berkansasmaz.com/rss"
+    }
+  ]
+}

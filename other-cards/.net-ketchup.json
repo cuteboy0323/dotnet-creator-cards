@@ -1,0 +1,24 @@
+﻿{
+  "name": ".NET Ketchup",
+  "sectionTitle": "🐙 Aggregator Sites",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET, Aggregator Site",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Site",
+      "url": "https://dotnetketchup.com"
+    }
+  ],
+  "feeds": []
+}

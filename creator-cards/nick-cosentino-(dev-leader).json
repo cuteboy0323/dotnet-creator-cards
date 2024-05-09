@@ -1,0 +1,49 @@
+﻿{
+  "name": "Nick Cosentino (Dev Leader)",
+  "sectionTitle": null,
+  "countryCode": "ca",
+  "slogan": "Leveling up your software engineering abilities",
+  "type": "CREATOR",
+  "bio": "Dev Leader on social media. Principal Software Engineering Manager at Microsoft. Views are my own.",
+  "tags": ".NET, C#, Tutorials, Microsoft, Unity3D",
+  "socials": {
+    "youtube": "https://www.youtube.com/@devleader",
+    "linkedin": "https://www.linkedin.com/in/nickcosentino",
+    "twitter": "https://www.twitter.com/devleaderca",
+    "github": "https://www.github.com/ncosentino",
+    "mastodon": "https://hachyderm.io/@devleader",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Website",
+      "url": "https://www.devleader.ca"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@devleader"
+    },
+    {
+      "name": "All Dev Leader Links",
+      "url": "https://linktr.ee/devleader"
+    },
+    {
+      "name": "Dude, Where's My Code? Podcast",
+      "url": "https://www.youtube.com/@dudewheresmycode"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/dev.leader"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.devleader.ca/tag/dotnet/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://siftrss.com/f/jLpYVpVjqy"
+    }
+  ]
+}

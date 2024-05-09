@@ -1,0 +1,24 @@
+﻿{
+  "name": "Discover.NET",
+  "sectionTitle": "🐙 Aggregator Sites",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET, Aggregator Site",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Site",
+      "url": "https://discoverdot.net"
+    }
+  ],
+  "feeds": []
+}

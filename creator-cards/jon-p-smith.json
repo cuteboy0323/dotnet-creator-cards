@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jon P Smith",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "ASP.NET Core, EF Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/thereformedprog",
+    "github": "https://github.com/JonPSmith",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.thereformedprogrammer.net"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.thereformedprogrammer.net/feed/"
+    }
+  ]
+}

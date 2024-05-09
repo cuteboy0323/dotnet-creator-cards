@@ -1,0 +1,37 @@
+﻿{
+  "name": "Frank Liu",
+  "sectionTitle": null,
+  "countryCode": "ca",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Blazor, ASP.NET Core",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/FrankLiuSoftware/",
+    "linkedin": "",
+    "twitter": "https://twitter.com/frankliucs",
+    "github": "https://github.com/frank-liu-toronto",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Site",
+      "url": "https://frankliucs.com"
+    },
+    {
+      "name": "Blog",
+      "url": "https://frankliucs.com/blog/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV26kRmZIQALWhCkO_XKA-Q"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://frankliucs.com/feed/"
+    }
+  ]
+}

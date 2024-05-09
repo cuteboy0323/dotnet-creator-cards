@@ -1,0 +1,37 @@
+﻿{
+  "name": "Mark Heath",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, ASP.NET Core, Azure",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/mark_heath",
+    "github": "https://github.com/markheath",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Pluralsight",
+      "url": "https://app.pluralsight.com/profile/author/mark-heath"
+    },
+    {
+      "name": "Blog",
+      "url": "https://markheath.net"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://markheath.net/feed/rss/"
+    },
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://markheath.net/feed/atom/"
+    }
+  ]
+}

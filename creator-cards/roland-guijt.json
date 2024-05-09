@@ -1,0 +1,24 @@
+﻿{
+  "name": "Roland Guijt",
+  "sectionTitle": null,
+  "countryCode": "nl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/rolandguijt",
+    "twitter": "https://twitter.com/rolandguijt",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Pluralsight",
+      "url": "https://app.pluralsight.com/profile/author/roland-guijt"
+    }
+  ],
+  "feeds": []
+}

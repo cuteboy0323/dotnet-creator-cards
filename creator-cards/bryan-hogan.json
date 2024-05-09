@@ -1,0 +1,33 @@
+﻿{
+  "name": "Bryan Hogan",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Podcast",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/bryanjhogan/",
+    "twitter": "https://twitter.com/bryanjhogan",
+    "github": "https://github.com/bryanjhogan",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://nodogmapodcast.bryanhogan.net/"
+    },
+    {
+      "name": "Blog",
+      "url": "https://nodogmablog.bryanhogan.net/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://nodogmablog.bryanhogan.net/index.xml"
+    }
+  ]
+}

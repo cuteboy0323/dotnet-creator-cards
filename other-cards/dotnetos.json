@@ -1,0 +1,29 @@
+﻿{
+  "name": "Dotnetos",
+  "sectionTitle": "🤹 Multi-Creator Channels, Creator Name Unkown",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "https://youtube.com/c/Dotnetos",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://dotnetos.org/blog"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCC25ZltZWdfjwpTw7XXrybw"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+﻿{
+  "name": "Alan Smith",
+  "sectionTitle": null,
+  "countryCode": "se",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Azure AI",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/CloudCastsAlanSmith",
+    "linkedin": "",
+    "twitter": "https://twitter.com/alansmith",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTH0I--TUDL-7WgI7wZfwnQ"
+    }
+  ]
+}

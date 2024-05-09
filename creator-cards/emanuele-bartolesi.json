@@ -1,0 +1,37 @@
+﻿{
+  "name": "Emanuele Bartolesi",
+  "sectionTitle": null,
+  "countryCode": "ch",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Expert Azure and M365 Developer, Technical Author, and Course Instructor",
+  "tags": ".NET, Blazor, Azure",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/bartolesiemanuele",
+    "twitter": "https://twitter.com/kasuken",
+    "github": "https://github.com/kasuken",
+    "mastodon": "",
+    "sessionize": "https://sessionize.com/emanuelebartolesi/"
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://dev.to/kasuken"
+    },
+    {
+      "name": "Blog RSS",
+      "url": "https://dev.to/feed/kasuken"
+    },
+    {
+      "name": "Mastering Minimal APIs in ASP.NET Core (Book)",
+      "url": "https://www.packtpub.com/product/mastering-minimal-apis-in-aspnet-core/9781803237824"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "BlogRssTag",
+      "url": "https://dev.to/feed/kasuken"
+    }
+  ]
+}

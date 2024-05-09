@@ -1,0 +1,24 @@
+﻿{
+  "name": "Shawn Clabough",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/DotNetSuperhero",
+    "github": "https://github.com/clabough",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://topenddevs.com/podcasts/adventures-in-net"
+    }
+  ],
+  "feeds": []
+}

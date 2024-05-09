@@ -1,0 +1,33 @@
+﻿{
+  "name": "Jonah Andersson",
+  "sectionTitle": null,
+  "countryCode": "se",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Azure",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/cjkodare",
+    "github": "https://github.com/jonahandersson",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Linktree",
+      "url": "https://linktr.ee/jonahandersson"
+    },
+    {
+      "name": "Blog",
+      "url": "https://jonahandersson.tech/blog/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://jonahandersson.tech/feed/"
+    }
+  ]
+}

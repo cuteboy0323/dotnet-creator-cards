@@ -1,0 +1,33 @@
+﻿{
+  "name": "Michael Eaton",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Proven technical leader and developer with almost three decades of experience focused almost exclusively on building solutions for the Microsoft ecosystem. He is a Principal Consultant, helping clients solve problems and build amazing software. He is a blogger and writes about leadership and tech.",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/mjeaton/",
+    "twitter": "https://twitter.com/mjeaton",
+    "github": "https://github.com/mjeaton",
+    "mastodon": "https://fosstodon.org/@mjeaton@our.devchatter.com",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://samestuffdifferentday.net/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "dotnet",
+      "url": "https://samestuffdifferentday.net/feed/by_tag/dotnet.xml"
+    },
+    {
+      "type": "personal",
+      "url": "https://samestuffdifferentday.net/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+﻿{
+  "name": "Luke Malpass",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Avalonia UI, WPF",
+  "socials": {
+    "youtube": "https://youtube.com/c/angelsix",
+    "linkedin": "",
+    "twitter": "https://twitter.com/angelsixuk",
+    "github": "https://github.com/angelsix",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ3AxeCHGPZkMi3kRfCuiHw"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+﻿{
+  "name": "Richard Campbell",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/richcampbell",
+    "github": "https://github.com/RichardCampbell",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast Site",
+      "url": "https://www.dotnetrocks.com"
+    },
+    {
+      "name": "Podcast on Bullhorn.fm",
+      "url": "https://www.bullhorn.fm/dotnetrocks"
+    }
+  ],
+  "feeds": []
+}

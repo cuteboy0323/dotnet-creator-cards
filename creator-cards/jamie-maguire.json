@@ -1,0 +1,37 @@
+﻿{
+  "name": "Jamie Maguire",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Azure AI, .NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/jamiemaguiredotnet/",
+    "twitter": "https://twitter.com/jamie_maguire1",
+    "github": "https://github.com/jamiemaguiredotnet",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://jamiemaguire.net/"
+    },
+    {
+      "name": "LinkedIn Learning",
+      "url": "https://www.linkedin.com/learning/instructors/jamie-maguire"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://jamiemaguire.net/index.php/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://jamiemaguire.net/index.php/comments/feed/"
+    }
+  ]
+}

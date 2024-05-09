@@ -1,0 +1,33 @@
+﻿{
+  "name": "Adnan Rafiq",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, SQL",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "https://github.com/marafiq",
+    "mastodon": "https://hachyderm.io/@adnanrafiq",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://adnanrafiq.com/blog/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://adnanrafiq.com/blog/rss.xml"
+    },
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://adnanrafiq.com/blog/atom.xml"
+    }
+  ]
+}

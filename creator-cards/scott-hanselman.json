@@ -1,0 +1,29 @@
+﻿{
+  "name": "Scott Hanselman",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET",
+  "socials": {
+    "youtube": "https://www.youtube.com/channel/UCL-fHOdarou-CR2XUmK48Og",
+    "linkedin": "",
+    "twitter": "https://twitter.com/shanselman",
+    "github": "https://github.com/shanselman",
+    "mastodon": "https://hachyderm.io/@shanselman",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://www.hanselminutes.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL-fHOdarou-CR2XUmK48Og"
+    }
+  ]
+}

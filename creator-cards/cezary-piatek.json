@@ -1,0 +1,44 @@
+﻿{
+  "name": "Cezary Piątek",
+  "type": "CREATOR",
+  "tags": ".NET, C#, ASP.NET, Testing, Architecture, Roslyn",
+  "github": "https://github.com/cezarypiatek",
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://cezarypiatek.github.io"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://twitter.com/cezary_piatek"
+    }
+  ],
+  "feeds": [{
+    "type": "dotnet",
+    "url": "https://cezarypiatek.github.io/index.xml"
+  }],
+  "projects": [
+    {
+      "name": "NScenario",
+      "description": "Library for annotating steps of test case scenarios",
+      "url": "https://github.com/cezarypiatek/NScenario"
+    },
+    {
+      "name": "NScenario",
+      "description": "Cross-platform UI app that facilitates WireMock.NET troubleshooting.",
+      "url": "https://github.com/WireMock-Net/WireMockInspector"
+    },
+    {
+      "name": "GRPC-Mock-Server",
+      "description": "Standalone component for mocking GRPC services",
+      "url": "https://github.com/cezarypiatek/GRPC-Mock-Server"
+    },
+    {
+      "name": "MappingGenerator",
+      "description": "Design time alternative to AutoMapper.",
+      "url": "https://mappinggenerator.net/"
+    }
+  ]
+}
+
+

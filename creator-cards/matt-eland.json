@@ -1,0 +1,41 @@
+{
+  "name": "Matt Eland",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "I teach, write and speak about Software Engineering & AI/ML with dotnet, Azure, & Python.",
+  "tags": ".NET, C#, ML.NET",
+  "socials": {
+    "youtube": "https://MattOnDataScience.com",
+    "linkedin": "https://www.linkedin.com/in/matteland/",
+    "twitter": "https://twitter.com/IntegerMan",
+    "github": "https://github.com/integerman",
+    "mastodon": "https://techhub.social/@IntegerMan",
+    "sessionize": "https://sessionize.com/matt-eland/"
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://NewDevsGuide.com/"
+    },
+    {
+      "name": "Blog",
+      "url": "https://AccessibleAI.dev/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://newdevsguide.com/feed/atom/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://accessibleai.dev/index.xml"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtzmz6BfJqDx-8IHkh6ovwA"
+    }
+  ]
+}

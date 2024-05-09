@@ -1,0 +1,47 @@
+﻿{
+  "name": "Martin Zikmund",
+  "type": "CREATOR",
+  "tags": ".NET, C#, Uno Platform",
+  "github": "https://github.com/MartinZikmund",
+  "channels": [
+    {
+      "name": "Site",
+      "url": "https://mzikmund.dev/"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@mzikmund"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://twitch.tv/MartinZikmund"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "dotnet",
+      "url": "https://mzikmund.dev/rss/"
+    },
+    {
+      "type": "dotnet",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB6Td35bzTvcJN_HG6TLtwA"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Uno Platform",
+      "description": ".NET cross-Platform application development framework",
+      "url": "https://github.com/unoplatform/uno"
+    },
+    {
+      "name": "Martin Zikmund",
+      "description": "Personal website and blog",
+      "url": "https://github.com/MartinZikmund/mzikmund"
+    },
+    {
+      "name": "Playing with Physics",
+      "description": "Set of apps demonstrating high-school physics phenomena",
+      "url": "https://github.com/MartinZikmund/PlayingWithPhysics"
+    }
+  ]
+}

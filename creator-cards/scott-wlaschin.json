@@ -1,0 +1,24 @@
+﻿{
+  "name": "Scott Wlaschin",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "F#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/ScottWlaschin",
+    "github": "https://github.com/swlaschin",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Site",
+      "url": "https://fsharpforfunandprofit.com"
+    }
+  ],
+  "feeds": []
+}

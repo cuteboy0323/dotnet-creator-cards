@@ -1,0 +1,29 @@
+﻿{
+  "name": "Laurent Kempé",
+  "sectionTitle": null,
+  "countryCode": "fr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Team Lead, Distinguished Solution Architect with a passion for shipping high quality products by empowering development team and culture",
+  "tags": ".NET, C#, WebAssembly",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/laurentkempe/",
+    "twitter": "https://twitter.com/laurentkempe",
+    "github": "https://github.com/laurentkempe",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://laurentkempe.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://laurentkempe.com/atom.xml"
+    }
+  ]
+}

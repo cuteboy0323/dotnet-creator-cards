@@ -1,0 +1,28 @@
+﻿{
+  "name": "Jessica Engstrom",
+  "sectionTitle": null,
+  "countryCode": "se",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Blazor, Podcast",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/engstromjess",
+    "github": "https://github.com/EngstromJess",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://www.codingafterwork.com/"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://www.twitch.tv/codingafterwork"
+    }
+  ],
+  "feeds": []
+}

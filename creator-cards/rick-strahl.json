@@ -1,0 +1,29 @@
+﻿{
+  "name": "Rick Strahl",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Markdown",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/rickstrahl",
+    "github": "https://github.com/RickStrahl",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://weblog.west-wind.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://feeds.feedburner.com/rickstrahl"
+    }
+  ]
+}

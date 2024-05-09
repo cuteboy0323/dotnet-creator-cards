@@ -1,0 +1,29 @@
+﻿{
+  "name": "Steve Ardalis Smith",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Domain-Driven Design, Clean Architecture, .NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/stevenandrewsmith/",
+    "twitter": "https://twitter.com/ardalis",
+    "github": "https://github.com/ardalis",
+    "mastodon": "https://fosstodon.org/@ardalis",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://ardalis.com/blog"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://ardalis.com/rss.xml/"
+    }
+  ]
+}

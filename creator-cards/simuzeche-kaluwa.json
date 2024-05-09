@@ -1,0 +1,24 @@
+﻿{
+  "name": "Simuzeche Kaluwa",
+  "sectionTitle": null,
+  "countryCode": "mw",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, ASP.NET Core",
+  "socials": {
+    "youtube": "https://www.youtube.com/channel/UCQw4zDb735eezImafcyYlWg",
+    "linkedin": "",
+    "twitter": "https://twitter.com/simuzeche",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQw4zDb735eezImafcyYlWg"
+    }
+  ]
+}

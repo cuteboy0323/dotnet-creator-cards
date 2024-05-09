@@ -1,0 +1,33 @@
+﻿{
+  "name": "Valentin Anghel",
+  "sectionTitle": null,
+  "countryCode": "ro",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/sharpprograming",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://programmingcsharp.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://programmingcsharp.com/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://programmingcsharp.com/comments/feed/"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jürgen Gutsch",
+  "sectionTitle": null,
+  "countryCode": "ch",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/sharpcms/",
+    "github": "https://github.com/JuergenGutsch",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://asp.net-hacker.rocks"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://asp.net-hacker.rocks/rss.xml"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+﻿{
+  "name": "Patrick Smacchia",
+  "sectionTitle": null,
+  "countryCode": "mu",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Architecture, ndepend",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/patrick-smacchia-b0123110/",
+    "twitter": "https://twitter.com/ndepend",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.ndepend.com"
+    }
+  ],
+  "feeds": []
+}

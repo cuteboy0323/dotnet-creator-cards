@@ -1,0 +1,28 @@
+﻿{
+  "name": "Stacy Cashmore",
+  "sectionTitle": null,
+  "countryCode": "nl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Azure Static Web Apps",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/Stacy_Cash",
+    "github": "https://github.com/StacyCash",
+    "mastodon": "https://tech.lgbt/@StacyClouds",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Beginning Static Web Apps with Blazor (Book)",
+      "url": "https://link.springer.com/book/10.1007/978-1-4842-8146-8"
+    },
+    {
+      "name": "Blog",
+      "url": "https://www.stacy-clouds.net/blog-posts"
+    }
+  ],
+  "feeds": []
+}

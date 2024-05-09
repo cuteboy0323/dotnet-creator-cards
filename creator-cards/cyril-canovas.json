@@ -1,0 +1,29 @@
+﻿{
+  "name": "Cyril Canovas",
+  "sectionTitle": null,
+  "countryCode": "fr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Akka.NET, Architecture",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "https://github.com/cyrilcanovas",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://goatreview.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://goatreview.com/rss/"
+    }
+  ]
+}

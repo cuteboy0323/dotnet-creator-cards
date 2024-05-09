@@ -1,0 +1,45 @@
+﻿{
+  "name": ".NET Microsoft Channels",
+  "sectionTitle": "👔 Official MSFT / .NET Foundation Content Resources / Xamarin",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET, C#, ASP.NET Core, .NET MAUI",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/dotNET",
+    "linkedin": "https://www.linkedin.com/groups/40949/",
+    "twitter": "https://twitter.com/dotnet",
+    "github": "https://github.com/dotnet",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://devblogs.microsoft.com/dotnet"
+    },
+    {
+      "name": "Documentation",
+      "url": "https://docs.microsoft.com/dotnet"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/c/dotNET"
+    },
+    {
+      "name": "Homepage",
+      "url": "https://dot.net/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://devblogs.microsoft.com/dotnet/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvtT19MZW8dq5Wwfu6B0oxw"
+    }
+  ]
+}

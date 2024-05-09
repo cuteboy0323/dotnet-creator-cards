@@ -1,0 +1,29 @@
+﻿{
+  "name": "Szymon Kulec",
+  "sectionTitle": null,
+  "countryCode": "pl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/szymon-kulec/",
+    "twitter": "https://twitter.com/Scooletz",
+    "github": "https://github.com/Scooletz",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.scooletz.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://blog.scooletz.com/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+﻿{
+  "name": "The Morning Brew by Chris Alcock, UK",
+  "sectionTitle": "🐙 Aggregator Sites",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET, Aggregator Site",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Site",
+      "url": "https://blog.cwa.me.uk/"
+    }
+  ],
+  "feeds": []
+}

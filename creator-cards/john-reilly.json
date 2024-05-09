@@ -1,0 +1,29 @@
+﻿{
+  "name": "John Reilly",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/johnny_reilly",
+    "github": "https://github.com/johnnyreilly",
+    "mastodon": "https://fosstodon.org/@johnny_reilly",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.johnnyreilly.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://blog.johnnyreilly.com/rss.xml"
+    }
+  ]
+}

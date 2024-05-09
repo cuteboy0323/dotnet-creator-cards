@@ -1,0 +1,24 @@
+﻿{
+  "name": "Wes Doyle",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, AWS",
+  "socials": {
+    "youtube": "https://youtube.com/c/WesDoyle",
+    "linkedin": "https://www.linkedin.com/in/wes-doyle/",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfniixfhHqpIGbU7z2JCNJw"
+    }
+  ]
+}

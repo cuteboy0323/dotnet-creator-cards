@@ -1,0 +1,28 @@
+﻿{
+  "name": "Carl Sargunar",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Docker, Umbraco, Maui",
+  "socials": {
+    "youtube": "https://www.youtube.com/@carlcodes8422",
+    "linkedin": "https://www.linkedin.com/in/carl-sargunar-63b5814/",
+    "twitter": "https://twitter.com/carlcod_es",
+    "github": "https://github.com/CarlSargunar",
+    "mastodon": "",
+    "sessionize": "https://sessionize.com/carl-sargunar"
+  },
+  "channels": [
+    {
+      "name": "Twitch",
+      "url": "https://www.twitch.tv/carlcod_es"
+    },
+    {
+      "name": "Site",
+      "url": "https://carlcod.es/"
+    }
+  ],
+  "feeds": []
+}

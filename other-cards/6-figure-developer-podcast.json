@@ -1,0 +1,24 @@
+﻿{
+  "name": "6 Figure Developer Podcast",
+  "sectionTitle": "🤹 Multi-Creator Channels, Creator Name Unkown",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": "Podcast, .NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://6figuredev.com/category/podcast/"
+    }
+  ],
+  "feeds": []
+}

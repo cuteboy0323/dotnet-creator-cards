@@ -1,0 +1,24 @@
+﻿{
+  "name": "Stefan Djokic",
+  "sectionTitle": null,
+  "countryCode": "rs",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Architecture, EntityFramework",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/djokic-stefan/",
+    "twitter": "https://twitter.com/TheCodeMan__",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.exlrt.com/blog?a=stefan-djokic"
+    }
+  ],
+  "feeds": []
+}

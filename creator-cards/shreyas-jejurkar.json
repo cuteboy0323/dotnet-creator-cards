@@ -1,0 +1,29 @@
+﻿{
+  "name": "Shreyas Jejurkar",
+  "sectionTitle": null,
+  "countryCode": "in",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/ShreyasJejurkar",
+    "github": "https://github.com/ShreyasJejurkar",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://shreyasjejurkar.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://shreyasjejurkar.com/feed/"
+    }
+  ]
+}

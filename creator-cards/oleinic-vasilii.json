@@ -1,0 +1,23 @@
+{
+  "name": "Vasilii Oleinic",
+  "type": "CREATOR",
+  "tags": ".NET, C#, ASP.NET, Azure, MinimalAPI",
+  "github": "https://github.com/ByteRain0",
+  "channels": [
+    {
+      "name": "Youtube",
+      "url": "https://www.youtube.com/channel/UCuY6_xAkpM1MhtIByZybjrA"
+    },
+    {
+      "name": "Newsletter",
+      "url": "https://voleinic.substack.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "dotnet",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuY6_xAkpM1MhtIByZybjrA"
+    }
+  ],
+  "projects": []
+}

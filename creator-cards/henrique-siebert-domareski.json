@@ -1,0 +1,29 @@
+﻿{
+  "name": "Henrique Siebert Domareski",
+  "sectionTitle": null,
+  "countryCode": "nl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Azure",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/henriquesd",
+    "twitter": "",
+    "github": "https://github.com/henriquesd",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://henriquesd.medium.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://medium.com/feed/@henriquesd"
+    }
+  ]
+}

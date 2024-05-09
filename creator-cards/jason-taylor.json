@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jason Taylor",
+  "sectionTitle": null,
+  "countryCode": "au",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/jasontaylordev/",
+    "twitter": "https://twitter.com/jasontaylordev",
+    "github": "https://github.com/jasontaylordev",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://jasontaylor.dev/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://jasontaylor.dev/feed/"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿{
+  "name": "Mohsen Rajabi",
+  "sectionTitle": null,
+  "countryCode": "ir",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Software Engineer | Architect | Consultant | I love open source",
+  "tags": "Microservices, .NET, ASP.NET Core, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://linkedin.com/in/mohsen-rajabi72",
+    "twitter": "https://twitter.com/mohsen_rajabi72",
+    "github": "https://github.com/EngRajabi",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://medium.com/@mohsen_rajabi"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://medium.com/feed/@mohsen_rajabi"
+    }
+  ]
+}

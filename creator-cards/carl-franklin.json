@@ -1,0 +1,28 @@
+﻿{
+  "name": "Carl Franklin",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Blazor",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/carlfranklin/",
+    "twitter": "https://twitter.com/carlfranklin",
+    "github": "https://github.com/carlfranklin",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://www.dotnetrocks.com/"
+    },
+    {
+      "name": "BlazorTrain YouTube",
+      "url": "https://www.youtube.com/playlist?list=PL8h4jt35t1wjvwFnvcB2LlYL4jLRzRmoz"
+    }
+  ],
+  "feeds": []
+}

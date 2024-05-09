@@ -1,0 +1,33 @@
+﻿{
+  "name": "David McCarter",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/realDotNetDave",
+    "github": "https://github.com/RealDotNetDave",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://dotnettips.wordpress.com/"
+    },
+    {
+      "name": "Live Show",
+      "url": "https://www.c-sharpcorner.com/live/rockin-the-code-world-with-dotnetdave"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://dotnettips.wordpress.com/feed/"
+    }
+  ]
+}

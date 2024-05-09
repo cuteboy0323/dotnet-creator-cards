@@ -1,0 +1,29 @@
+﻿{
+  "name": "Bhrugen Patel",
+  "sectionTitle": null,
+  "countryCode": "in",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, ASP.NET Core, Blazor",
+  "socials": {
+    "youtube": "https://www.youtube.com/user/bhrugen1990",
+    "linkedin": "",
+    "twitter": "",
+    "github": "https://github.com/bhrugen",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Courses",
+      "url": "https://www.dotnetmastery.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-4lngmBF7h1OVzmCuDiNdw"
+    }
+  ]
+}

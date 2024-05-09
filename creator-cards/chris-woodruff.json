@@ -1,0 +1,33 @@
+﻿{
+  "name": "Chris Woodruff",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Web APIs, EFCore, MSSQL",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/chriswoodruff/",
+    "twitter": "https://twitter.com/cwoodruff",
+    "github": "https://github.com/cwoodruff",
+    "mastodon": "https://mastodon.social/@cwoodruff",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://woodruff.dev/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://woodruff.dev/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://woodruff.dev/comments/feed/"
+    }
+  ]
+}

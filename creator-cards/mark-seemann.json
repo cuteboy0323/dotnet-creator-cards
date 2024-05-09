@@ -1,0 +1,33 @@
+﻿{
+  "name": "Mark Seemann",
+  "sectionTitle": null,
+  "countryCode": "dk",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Architecutre, .NET, F#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/ploeh",
+    "github": "https://github.com/ploeh",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.ploeh.dk/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://blog.ploeh.dk/rss.xml"
+    },
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://blog.ploeh.dk/atom.xml"
+    }
+  ]
+}

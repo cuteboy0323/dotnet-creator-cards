@@ -1,0 +1,33 @@
+﻿{
+  "name": "Leomaris Reyes",
+  "sectionTitle": null,
+  "countryCode": "do",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET MAUI, Xamarin",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/leomaris-reyes-1b598661",
+    "twitter": "https://twitter.com/leomarisreyes11",
+    "github": "https://github.com/LeomarisReyes",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://askxammy.com/"
+    },
+    {
+      "name": "Telerik",
+      "url": "https://www.telerik.com/blogs/author/leomaris-reyes"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://askxammy.com/feed/"
+    }
+  ]
+}

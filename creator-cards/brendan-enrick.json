@@ -1,0 +1,41 @@
+﻿{
+  "name": "Brendan Enrick",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, ASP.NET Core",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/DevChatter/",
+    "linkedin": "",
+    "twitter": "https://twitter.com/brendoneus",
+    "github": "https://github.com/benrick",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://brendoneus.com/"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://www.twitch.tv/DevChatter"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCA8TsqMrOdFBv66iIuU6efA"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://brendoneus.com/feed.xml"
+    },
+    {
+      "type": "AHrefFeedType",
+      "url": "https://brendoneus.com/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿{
+  "name": "Marinko Spasojevic",
+  "sectionTitle": null,
+  "countryCode": "rs",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, ASP.NET Core, Blazor, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/marinko-spasojevic-95bb023b/",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://code-maze.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://code-maze.com/feed/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿{
+  "name": "Micheal Colhoun",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, Azure",
+  "socials": {
+    "youtube": "https://www.youtube.com/channel/UC-mHR47cULEfJHvk49t1zQA/videos",
+    "linkedin": "",
+    "twitter": "https://twitter.com/colhountech",
+    "github": "https://github.com/colhountech",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://colhountech.com/blog/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://colhountech.com/feed/"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-mHR47cULEfJHvk49t1zQA"
+    }
+  ]
+}

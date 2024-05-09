@@ -1,0 +1,33 @@
+﻿{
+  "name": "Davide Bellone",
+  "sectionTitle": null,
+  "countryCode": "it",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/bellonedavide/",
+    "twitter": "https://twitter.com/BelloneDavide",
+    "github": "https://github.com/bellons91",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.code4it.dev"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.code4it.dev/rss.xml"
+    },
+    {
+      "type": "AHrefFeedType",
+      "url": "https://www.code4it.dev/rss.xml"
+    }
+  ]
+}

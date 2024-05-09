@@ -1,0 +1,33 @@
+﻿{
+  "name": "João Antunes",
+  "sectionTitle": null,
+  "countryCode": "pt",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/CodingMilitia",
+    "linkedin": "https://www.linkedin.com/in/joaofbantunes/",
+    "twitter": "https://twitter.com/joaofbantunes",
+    "github": "https://github.com/joaofbantunes",
+    "mastodon": "https://mastodon.social/@joaofbantunes",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://blog.codingmilitia.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWwlh9aTz2pGn6q2__yMn_g"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://blog.codingmilitia.com/feed.xml"
+    }
+  ]
+}

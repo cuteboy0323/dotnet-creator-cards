@@ -1,0 +1,37 @@
+﻿{
+  "name": "Les Jackson",
+  "sectionTitle": null,
+  "countryCode": "au",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET MAUI, ASP.NET Core, Blazor",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/binarythistle",
+    "linkedin": "",
+    "twitter": "https://twitter.com/binarythistle",
+    "github": "https://github.com/binarythistle",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://dotnetplaybook.com/"
+    },
+    {
+      "name": "Linktree",
+      "url": "https://linktr.ee/binarythistle"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIMRGVXufHT69s1uaHHYJIA"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://dotnetplaybook.com/feed/"
+    }
+  ]
+}

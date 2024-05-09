@@ -1,0 +1,27 @@
+﻿{
+  "name": "Christian Nagel",
+  "sectionTitle": null,
+  "countryCode": "at",
+  "slogan": "Always learn something new!",
+  "type": "CREATOR",
+  "bio": "Christian is Microsoft MVP, book author, developer, trainer, and consultant working with .NET and Microsoft Azure",
+  "tags": ".NET, C#, Azure, ASP.NET Core, EF Core, DevOps",
+  "socials": {
+    "linkedin": "https://www.linkedin.com/in/cnagel/",
+    "twitter": "https://twitter.com/ChristianNagel",
+    "github": "https://github.com/christiannagel",
+    "sessionize": "https://sessionize.com/christian-nagel/"
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://csharp.christiannagel.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://csharp.christiannagel.com/feed/"
+    }
+  ]
+}

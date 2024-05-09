@@ -1,0 +1,33 @@
+﻿{
+  "name": "Steve Gordon",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/stevejgordon",
+    "github": "https://github.com/stevejgordon",
+    "mastodon": "https://fosstodon.org/@stevejgordon",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Pluralsight",
+      "url": "https://app.pluralsight.com/profile/author/steve-gordon"
+    },
+    {
+      "name": "Blog",
+      "url": "https://www.stevejgordon.co.uk/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.stevejgordon.co.uk/feed"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿{
+  "name": "Mukesh Murugan",
+  "bio": "Senior Software Engineer working with .NET, GoLang, AWS, Terraform & Kubernetes.",
+  "type": "CREATOR",
+  "countryCode": "in",
+  "tags": ".NET, C#, ASP.NET, AWS",
+  "github": "https://github.com/iammukeshm",
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://codewithmukesh.com/blog"
+    },
+    {
+      "name": "Youtube",
+      "url": "https://www.youtube.com/@codewithmukesh"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "dotnet",
+      "url": "https://codewithmukesh.com/rss.xml"
+    }
+  ],
+  "projects": [
+    {
+      "name": "fullstackhero",
+      "description": "Production Grade .NET 8 WebAPI Starter Kit with Multitenancy Support and Clean Code.",
+      "url": "https://github.com/fullstackhero/dotnet-webapi-starter-kit"
+    }
+  ]
+}

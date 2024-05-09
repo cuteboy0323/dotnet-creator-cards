@@ -1,0 +1,29 @@
+﻿{
+  "name": "Jérémy BRUN-PICARD",
+  "sectionTitle": null,
+  "countryCode": "fr",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, Xamarin/MAUI, Architecture",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/jeremybrunpicard/",
+    "twitter": "https://twitter.com/jbrunpicard",
+    "github": "https://github.com/JeremyBP",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.respawnsive.com/en/author/jeremy-brunpicardrespawnsive-com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.respawnsive.com/en/author/jeremy-brunpicardrespawnsive-com/feed/"
+    }
+  ]
+}

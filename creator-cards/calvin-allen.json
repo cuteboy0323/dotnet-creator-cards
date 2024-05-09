@@ -1,0 +1,39 @@
+{
+  "name": "Calvin Allen",
+  "sectionTitle": null,
+  "countryCode": "US",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Calvin is a C# / .NET Engineer at New Relic, Inc. (where he works on CodeStream!), a Microsoft MVP in Developer Technologies, and a GitKraken Ambassador. (He/Him)",
+  "tags": "C#, .NET, TypeScript, VSIX",
+  "socials": {
+    "youtube": "https://youtube.com/@CodingWithCalvin",
+    "linkedin": "https://www.linkedin.com/in/calvin-allen/",
+    "twitter": "https://twitter.com/_CalvinAllen",
+    "github": "https://github.com/calvinallen",
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.codingwithcalvin.net"
+    },
+    {
+      "name": "Newsletter",
+      "url": "https://codingwithcalvin.beehiiv.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "dotnet",
+      "url": "https://www.codingwithcalvin.net/dotnet-rss.xml"
+    },    
+    {
+      "type": "dotnet",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeh4DkPs0xLeaoDnmsGu0Og"
+    },
+    {
+      "type": "dotnet",
+      "url": "https://rss.beehiiv.com/feeds/NLDTnoygDY.xml"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+﻿{
+  "name": "Dan Clarke",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Podcast, .NET",
+  "socials": {
+    "youtube": "https://www.youtube.com/@danclarkeuk",
+    "linkedin": "https://www.linkedin.com/in/danclarkeuk/",
+    "twitter": "https://twitter.com/dracan",
+    "github": "https://github.com/dracan",
+    "mastodon": "https://mstdn.social/@danclarke",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.danclarke.com/"
+    },
+    {
+      "name": "Podcast",
+      "url": "https://unhandledexceptionpodcast.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.danclarke.com/rss"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB1t80pX8DqYt4tUGX8zc1g"
+    }
+  ]
+}

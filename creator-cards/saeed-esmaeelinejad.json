@@ -1,0 +1,19 @@
+﻿{
+  "name": "Saeed Esmaeelinejad",
+  "sectionTitle": null,
+  "countryCode": "ir",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "C#, EF, SQL Server, ASP.NET",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/saeed-esmaeelinejad/",
+    "twitter": "",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [],
+  "feeds": []
+}

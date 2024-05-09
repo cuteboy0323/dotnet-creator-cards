@@ -1,0 +1,34 @@
+﻿{
+  "name": "Mohamad Lawand",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "ASP.NET Core, .NET, Architecture, Cloud",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/MohamadLawand",
+    "linkedin": "https://www.linkedin.com/in/mlawand/",
+    "twitter": "https://twitter.com/Moe23",
+    "github": "https://github.com/mohamadlawand087",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://dev.to/moe23"
+    },
+    {
+      "name": "Site",
+      "url": "https://mohamadlawand.com"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9ao0wlk--d-bsjnCHBKDzA"
+    }
+
+  ]
+}

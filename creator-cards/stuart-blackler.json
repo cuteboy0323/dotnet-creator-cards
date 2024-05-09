@@ -1,0 +1,41 @@
+﻿{
+  "name": "Stuart Blackler",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "I help .NET & DevOps engineers expand their knowledge with tips, tricks and tutorials",
+  "tags": ".NET, C#, DevOps, AWS",
+  "socials": {
+    "youtube": "https://youtube.com/@CodeWithStu",
+    "linkedin": "https://www.linkedin.com/in/im5tu/",
+    "twitter": "https://twitter.com/CodeWithStu",
+    "github": "https://github.com/Im5tu",
+    "mastodon": "https://hachyderm.io/@codewithstu",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Youtube",
+      "url": "https://youtube.com/@CodeWithStu"
+    },
+    {
+      "name": "Blog",
+      "url": "https://im5tu.io/article/"
+    },
+    {
+      "name": "Newsletter",
+      "url": "https://news.codewithstu.tv"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCF5dh7bm49bpsZjWHYDG4Lg"
+    },
+    {
+      "type": "LinkTagRssType",
+      "url": "https://im5tu.io/tags/dotnet/index.xml"
+    }
+  ]
+}

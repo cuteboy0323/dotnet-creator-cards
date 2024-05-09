@@ -1,0 +1,37 @@
+﻿{
+  "name": "Muhammad Waseem",
+  "sectionTitle": null,
+  "countryCode": "pk",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C# , Entity Framework",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/mwaseemzakir/",
+    "twitter": "https://twitter.com/mwaseemzakir",
+    "github": "https://github.com/Mwaseemzakir",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": ".NET Newsletter",
+      "url": "https://mwaseemzakir.substack.com/"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com/IamMuhammadWaseemZakir"
+    },
+    {
+      "name": "Medium",
+      "url": "https://medium.com/@mwaseemzakir"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": " https://medium.com/feed/@mwaseemzakir"
+    }   
+  ]
+}

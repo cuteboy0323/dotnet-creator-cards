@@ -1,0 +1,29 @@
+﻿{
+  "name": "Rahul Rai",
+  "sectionTitle": null,
+  "countryCode": "au",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Azure, Kubernetes",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/rahulrai-in/",
+    "twitter": "https://twitter.com/rahulrai_in",
+    "github": "https://github.com/rahulrai-in",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://thecloudblog.net"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://thecloudblog.net/index.xml"
+    }
+  ]
+}

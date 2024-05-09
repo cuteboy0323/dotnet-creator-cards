@@ -1,0 +1,29 @@
+﻿{
+  "name": "Mike Irving",
+  "sectionTitle": null,
+  "countryCode": "gb",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Cross-platform Mobile and Web Developer, Speaker. Co-organiser of Dot Net North and Macc Tech",
+  "tags": ".NET, C#, Mobile",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/mikeirving/",
+    "twitter": "https://twitter.com/mikeirvingweb",
+    "github": "https://github.com/mikeirvingweb",
+    "mastodon": "",
+    "sessionize": "https://sessionize.com/mikeirving/"
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://www.mike-irving.co.uk"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "http://www.mike-irving.co.uk/rss/"
+    }
+  ]
+}

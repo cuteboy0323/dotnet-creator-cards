@@ -1,0 +1,37 @@
+﻿{
+  "name": ".NET Foundation",
+  "sectionTitle": "👔 Official MSFT / .NET Foundation Content Resources / Xamarin",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET",
+  "socials": {
+    "youtube": "https://www.youtube.com/c/NETFoundation",
+    "linkedin": "",
+    "twitter": "https://twitter.com/dotnetfdn",
+    "github": "https://github.com/dotnet",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Channel",
+      "url": "https://www.youtube.com/c/NETFoundation"
+    },
+    {
+      "name": "Homepage",
+      "url": "https://dotnetfoundation.org/"
+    },
+    {
+      "name": "Blog",
+      "url": "https://dotnetfoundation.org/blog"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiaZbznpWV1o-KLxj8zqR6A"
+    }
+  ]
+}

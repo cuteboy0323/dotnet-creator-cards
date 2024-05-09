@@ -1,0 +1,29 @@
+﻿{
+  "name": "Wolfgang Ofner",
+  "sectionTitle": null,
+  "countryCode": "ch",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "Azure, Kubernetes",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/wolfgangofner/",
+    "twitter": "https://twitter.com/wolfgang_ofner",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://programmingwithwolfgang.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "AHrefFeedType",
+      "url": "https://programmingwithwolfgang.com/feed.xml"
+    }
+  ]
+}

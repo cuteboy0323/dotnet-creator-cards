@@ -1,0 +1,29 @@
+﻿{
+  "name": "Erwin Staal",
+  "sectionTitle": null,
+  "countryCode": "nl",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": "DevOps, Azure",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/erwin_staal",
+    "github": "https://github.com/staal-it",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://erwinstaal.nl/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagRssType",
+      "url": "https://erwinstaal.nl/index.xml"
+    }
+  ]
+}

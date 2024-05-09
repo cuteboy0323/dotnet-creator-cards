@@ -1,0 +1,35 @@
+﻿{
+  "name": "Andrea Chiarelli",
+  "sectionTitle": null,
+  "countryCode": "it",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "Software Engineer and Technical Author, i.e., continuous learner @ Auth0 by Okta",
+  "tags": ".NET, C#. ASP.NET Core",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/andreachiarelli/",
+    "twitter": "https://twitter.com/andychiare",
+    "github": "https://github.com/andychiare",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://andreachiarelli.it/"
+    },
+    {
+      "name": ".NET Identity with Auth0 (e-book)",
+      "url": "https://auth0.com/resources/ebooks/net-identity-with-auth0"
+    }
+  ],
+  "feeds": [{
+      "type": "personal",
+      "url": "https://andreachiarelli.it/feed/articles.xml"  
+    },
+    {
+      "type": "dotnet",
+      "url": "https://andreachiarelli.it/feed/dotnet-articles.xml"  
+    }]
+}

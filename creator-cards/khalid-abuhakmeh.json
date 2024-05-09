@@ -1,0 +1,29 @@
+﻿{
+  "name": "Khalid Abuhakmeh",
+  "sectionTitle": null,
+  "countryCode": "us",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/buhakmeh",
+    "github": "https://github.com/khalidabuhakmeh",
+    "mastodon": "https://fosstodon.org/@khalidabuhakmeh@mastodon.social",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://khalidabuhakmeh.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "AHrefFeedType",
+      "url": "https://khalidabuhakmeh.com/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿{
+  "name": "Bojan Veljanovski",
+  "sectionTitle": null,
+  "countryCode": "mk",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#, SQL",
+  "socials": {
+    "youtube": "",
+    "linkedin": "https://www.linkedin.com/in/bojanv91/",
+    "twitter": "",
+    "github": "https://github.com/bojanv91",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Blog",
+      "url": "https://bojanveljanovski.com/"
+    }
+  ],
+  "feeds": [
+    {
+      "type": "LinkTagAtomType",
+      "url": "https://bojanveljanovski.com/feed/feed.xml"
+    }
+  ]
+}

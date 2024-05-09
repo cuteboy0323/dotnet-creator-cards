@@ -1,0 +1,19 @@
+﻿{
+  "name": "Holger Schwichtenberg",
+  "sectionTitle": null,
+  "countryCode": "de",
+  "slogan": "",
+  "type": "CREATOR",
+  "bio": "",
+  "tags": ".NET, C#",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/DOTNETDOKTOR",
+    "github": "https://github.com/HSchwichtenberg",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [],
+  "feeds": []
+}

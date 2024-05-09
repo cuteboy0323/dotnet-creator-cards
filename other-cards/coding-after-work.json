@@ -1,0 +1,28 @@
+﻿{
+  "name": "Coding After Work",
+  "sectionTitle": "🤹 Multi-Creator Channels, Creator Name Unkown",
+  "countryCode": null,
+  "slogan": "",
+  "type": "OTHER",
+  "bio": "",
+  "tags": ".NET, Blazor, Podcast",
+  "socials": {
+    "youtube": "",
+    "linkedin": "",
+    "twitter": "https://twitter.com/CodingAfterWork",
+    "github": "",
+    "mastodon": "",
+    "sessionize": ""
+  },
+  "channels": [
+    {
+      "name": "Podcast",
+      "url": "https://www.codingafterwork.com/"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://www.twitch.tv/codingafterwork"
+    }
+  ],
+  "feeds": []
+}
